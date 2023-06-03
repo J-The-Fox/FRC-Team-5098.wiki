@@ -2,7 +2,7 @@
 
 **To install WPILib, follow the steps below**  
 
-> Note: If you are using MacOS. You will need the Command Line Developer Tools installed. WPILib is working on removing this requirement but in the meantime you can install by opening the terminal and running the command `xcode-select --install`
+> Note: If you are using MacOS. You will need the Command Line Developer Tools installed. WPILib is working on removing this requirement but in the meantime you can install it by opening the terminal and running the command `xcode-select --install`
 
 1. Download the WPILib Installer from the [allwpilib](https://github.com/wpilibsuite/allwpilib/releases) GitHub Repo. Make sure to download the correct installer for your platform.
    - As a safety measure, you can verify the checksum of the file before installation to make sure nothing was tampered with. This will use the sha256 checksum instead of the md5. Although both will work
