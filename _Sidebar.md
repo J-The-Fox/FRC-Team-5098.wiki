@@ -25,7 +25,7 @@
 - ### Software
     - **WPILib**
         - Installation
-        - Vendordeps
+        - [Vendordeps](https://github.com/J-The-Fox/FRC-Team-5098/wiki/Vendordeps)
         - REV Examples
         - CTRE Examples
         - NavX Examples
@@ -41,3 +41,5 @@
     - **REV**
         - Installation
         - REV Hardware Client
+- ### Quizzes
+    - [Beginner](https://github.com/J-The-Fox/FRC-Team-5098/wiki/Quiz-(Beginner-Level))
