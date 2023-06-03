@@ -24,7 +24,7 @@
     - **Other**
 - ### Software
     - **WPILib**
-        - Installation
+        - [Installation](https://github.com/J-The-Fox/FRC-Team-5098/wiki/WPILib-Installation)
         - [Vendordeps](https://github.com/J-The-Fox/FRC-Team-5098/wiki/Vendordeps)
         - REV Examples
         - CTRE Examples
@@ -32,14 +32,14 @@
         - Shuffle Board
         - Smart Dashboard
     - **NI / FRC Game Tools**
-        - Installation
+        - [Installation](https://github.com/J-The-Fox/FRC-Team-5098/wiki/NI---FRC-Game-Tools-Installation)
         - Driver Station
         - RoboRio Imaging Tool
     - **Phoenix Framework**
-        - Installation
+        - [Installation](https://github.com/J-The-Fox/FRC-Team-5098/wiki/Phoenix-Framework-Installation)
         - Phoenix Tuner
     - **REV**
-        - Installation
+        - [Installation](https://github.com/J-The-Fox/FRC-Team-5098/wiki/REV-Installation)
         - REV Hardware Client
 - ### Quizzes
     - [Beginner](https://github.com/J-The-Fox/FRC-Team-5098/wiki/Quiz-(Beginner-Level))
