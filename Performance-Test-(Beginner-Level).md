@@ -8,8 +8,8 @@ The code below is designed to print "integer equals 5". However, when you run it
 
 integer = 5
 
-_if integer = 5:_
-    _print("integer equals 5")_
+`if integer = 5:`
+    `print("integer equals 5")`
 
 ### Java version
 
