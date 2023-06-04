@@ -14,15 +14,15 @@ _if integer = 5:_
 
 ### Java version
 
-_public class JavaTest {_
-    _public static void main(String[] args) {_
-      _Integer integer = 5;_
+public class JavaTest {
+    public static void main(String[] args) {
+      Integer integer = 5;
 
-      _if (integer = 5) {_
-        _System.out.println("integer equals 5");_
-      _}_
-    _}_
-_}_
+      if (integer = 5) {
+        System.out.println("integer equals 5");
+      }
+    }
+}
 
 ## Optimizing task
 
@@ -42,22 +42,22 @@ _if result == 2:_
 
 ### Java Version
 
-_public class JavaTest {_
-    _public static void main(String[] args) {_
-      _Integer testValue = 11;_
-      _Integer result = testValue % 3;_
+public class JavaTest {
+    public static void main(String[] args) {
+      Integer testValue = 11;
+      Integer result = testValue % 3;
 
-      _if (result == 0) {_
-        _System.out.println("result = 0");_
-      _}_
-      _if (result == 1) {_
-        _System.out.println("result = 1");_
-      _}_
-      _if (result == 2) {_
-        _System.out.println("result = 2");_
-      _}_
-    _}_
-_}_
+      if (result == 0) {
+        System.out.println("result = 0");
+      }
+      if (result == 1) {
+        System.out.println("result = 1");
+      }
+      if (result == 2) {
+        System.out.println("result = 2");
+      }
+    }
+}
 
 ## Creation Task
 
