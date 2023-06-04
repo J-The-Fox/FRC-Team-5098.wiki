@@ -6,7 +6,7 @@ The code below is designed to print "integer equals 5". However, when you run it
 
 ### Python Version
 
-_integer = 5_
+integer = 5
 
 _if integer = 5:_
     _print("integer equals 5")_
