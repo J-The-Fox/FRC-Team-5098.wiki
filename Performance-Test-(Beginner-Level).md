@@ -6,10 +6,10 @@ The code below is designed to print "integer equals 5". However, when you run it
 
 ### Python Version
 
-integer = 5
+_integer = 5_
 
-`if integer = 5:`
-    `print("integer equals 5")`
+_if integer = 5:_
+    _print("integer equals 5")_
 
 ### Java version
 
@@ -29,14 +29,14 @@ The code below functions, however, it can be optimized further. Adjust the code 
 
 ### Python Version
 
-`_testValue = 11_`
-`_result = testValue % 3_`
+_testValue = 11_
+_result = testValue % 3_
 
-`_if result == 0:_`
-    `_print("Result = 0")_`
-`_if result == 1:_`
-    `_print("Result = 1")_`
-`_if result == 2:_`
-    `_print("Result = 2")_`
+_if result == 0:_
+    _print("Result = 0")_
+_if result == 1:_
+    _print("Result = 1")_
+_if result == 2:_
+    _print("Result = 2")_
 
 ## Creation Task
