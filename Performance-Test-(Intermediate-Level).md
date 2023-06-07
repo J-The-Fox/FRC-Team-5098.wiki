@@ -12,7 +12,7 @@ while index < 6:
     index += 1
 ```
 ### Java
-
+```
 public class JavaTest2 {
   public static void main(String[] args) {
 
@@ -25,11 +25,11 @@ public class JavaTest2 {
     }
   }
 }
-
+```
 ## Optimize Task
 
 ### Python
-
+```
 minecraftCost = 24.99
 tShirtCost = 18.99
 raspberryPiCost = 999.99
@@ -52,9 +52,9 @@ displayText = "The cost of this item is " + str(raspberryPiCost)
 print(displayText)
 taxCost = raspberryPiCost * 1.1
 print("With tax, this item will cost " + str(taxCost))
-
+```
 ### Java
-
+```
 public class JavaTest {
     public static void main(String[] args) {
 
@@ -82,7 +82,7 @@ public class JavaTest {
       System.out.println("With tax, this item costs: " + taxCost);
       }
     }
-
+```
 ## Create Task
 
 Create a program that...
@@ -92,9 +92,9 @@ Create a program that...
 
 ### Python
 in order to get input from the user, you can use the method below 
-    input()
+```    input()```
 an example can be seen below
-    userInput = input("What is your eye color")
+```    userInput = input("What is your eye color")```
 
 As seen from the example, you can create a variable, and store the user input in it
 You may have also noticed that there is a string as a parameter in the input method. 
@@ -102,14 +102,14 @@ This string will be printed to the terminal whenever the mehtod is run
 
 ### Java 
 In order to get input from the user, first you must import the scanner method
-    import java.util.Scanner
+```    import java.util.Scanner```
 Then, you must create the Scanner Object
-    Scanner scanObject = new Scanner(System.in); // Create Scanner object
+```    Scanner scanObject = new Scanner(System.in); // Create Scanner object```
 in order to get input, you must use this method of the the Scanner object (scanObject)
-    String userInput = scanObject.nextLine();
+```    String userInput = scanObject.nextLine();```
 
-an example of this in full swing can be seen below 
-
+An example of this in full swing can be seen below 
+```
 import java.util.Scanner;
 
 public class JavaTest3 {
@@ -120,7 +120,7 @@ public class JavaTest3 {
 
     String SSN = scanObject.nextLine(); // get user input, store it on String "SSN"
     System.out.println("Your Social Security Number is: " + SSN); // output 
-
+```
   }
 }
 
