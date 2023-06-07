@@ -57,6 +57,7 @@ print("With tax, this item will cost " + str(taxCost))
 
 public class JavaTest {
     public static void main(String[] args) {
+
       Double minecraftCost = 24.99;
       Double tShirtCost = 18.99;
       Double raspberryPiCost = 999.99;
@@ -112,8 +113,8 @@ an example of this in full swing can be seen below
 import java.util.Scanner;
 
 public class JavaTest3 {
-  
   public static void main(String[] args) {
+
     Scanner scanObject = new Scanner(System.in); // Create Scanner object
     System.out.println("Enter your social security number!");
 
