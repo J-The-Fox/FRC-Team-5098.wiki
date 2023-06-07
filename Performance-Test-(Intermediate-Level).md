@@ -3,14 +3,14 @@ The code below is designed to print all the numbers from the list _testList_
 _There are ways to optimize it too if you find them, however that is not required._
 
 ### Python 
-'''
+```
 index = 0
 testList = [2,5,7,4,11]
 
 while index < 6:
     print(testList[index])
     index += 1
-'''
+```
 ### Java
 
 public class JavaTest2 {
