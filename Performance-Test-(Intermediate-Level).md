@@ -92,9 +92,13 @@ Create a program that...
 
 ### Python
 in order to get input from the user, you can use the method below 
-```    input()```
+```
+    input()
+```
 an example can be seen below
-```    userInput = input("What is your eye color")```
+```
+    userInput = input("What is your eye color")
+```
 
 As seen from the example, you can create a variable, and store the user input in it
 You may have also noticed that there is a string as a parameter in the input method. 
@@ -102,11 +106,17 @@ This string will be printed to the terminal whenever the mehtod is run
 
 ### Java 
 In order to get input from the user, first you must import the scanner method
-```    import java.util.Scanner```
+```
+    import java.util.Scanner
+```
 Then, you must create the Scanner Object
-```    Scanner scanObject = new Scanner(System.in); // Create Scanner object```
+```
+    Scanner scanObject = new Scanner(System.in); // Create Scanner object
+```
 in order to get input, you must use this method of the the Scanner object (scanObject)
-```    String userInput = scanObject.nextLine();```
+```
+    String userInput = scanObject.nextLine();
+```
 
 An example of this in full swing can be seen below 
 ```
