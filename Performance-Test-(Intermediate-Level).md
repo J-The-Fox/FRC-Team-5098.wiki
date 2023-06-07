@@ -13,8 +13,8 @@ while index < 6:
 
 ### Java
 
-public class JavaTest2 {
-
+public class JavaTest2 
+{
   public static void main(String[] args) {
     Integer index = 0;
     Integer[] testList = {2,5,7,4,11};
