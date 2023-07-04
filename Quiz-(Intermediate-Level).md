@@ -1,5 +1,7 @@
 # Quiz (Intermediate Level)
 
+(Not sure how much more we need here, as a lot is covered in the task)
+
 ## Classes and Constructors
 
 What are the benefits of classes? Why should we use them?
