@@ -43,3 +43,8 @@
         - REV Hardware Client
 - ### Quizzes
     - [Beginner](https://github.com/J-The-Fox/FRC-Team-5098/wiki/Quiz-(Beginner-Level))
+    - [Intermediate](https://github.com/J-The-Fox/FRC-Team-5098/wiki/Quiz-(Intermediate-Level))
+- ### Performance Tasks
+    - [Robot Programmer Task](https://github.com/J-The-Fox/FRC-Team-5098/wiki/Performance-Task-(Robot-Programmer-Level)#robot-programmer-task)
+    - [Performance Test (Beginner Level)](https://github.com/J-The-Fox/FRC-Team-5098/wiki/Performance-Test-(Beginner-Level))
+    - [Performance Test (Intermediate Level)](https://github.com/J-The-Fox/FRC-Team-5098/wiki/Performance-Test-(Intermediate-Level))
