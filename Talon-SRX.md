@@ -4,23 +4,19 @@
   <img src="https://cdn11.bigcommerce.com/s-7cuph2j78p/images/stencil/1280x1280/products/136/459/talon_srx_photo2__40556.1623362275.png?c=1" width="500" height="500" align="center"/>
 </p>
 
-> Image Credit: [CTRE Electronics](https://store.ctr-electronics.com/)
-
-The Talon SRX is a motor controller used for controlling motors. It is what we mainly have for controlling any motors that is not the Falcon 500 (as those have a motor controller built in). Although there are other motor controllers such as the Spark Max from REV or the Victor SPX from CTRE. We mainly stick to using the Talon SRX for our motor control
-
-> In the 2022 - 2023 season, our robot did not use any Talon SRXs. It only consisted of 10 Falcon 500s (8 for the swerve drive and 2 for the arm)
-
-<!--- 
-Add a link to the Falcon 500, Victor SPX and Spark Max wiki pages when completed
---->
-
 <!--- 
 Don't mind more HTML + Markdown. Wanted resizing of the image and this just works
 --->
 
+> Image Credit: [CTRE Electronics](https://store.ctr-electronics.com/)
+
+The Talon SRX is a motor controller used for controlling motors. It is what we mainly have for controlling any motors that is not the [Falcon 500](https://github.com/J-The-Fox/FRC-Team-5098/wiki/Falcon-500) (as those have a motor controller built in). Although there are other motor controllers such as the Spark Max from REV or the [Victor SPX](https://github.com/J-The-Fox/FRC-Team-5098/wiki/Victor-SPX) from CTRE. We mainly stick to using the Talon SRX for our motor control
+
+> In the 2022 - 2023 season, our robot did not use any Talon SRXs. It only consisted of 10 Falcon 500s (8 for the swerve drive and 2 for the arm)
+
 # Status Lights
 
-> Note: The status lights shown here are the same for the Victor SPX and Falcon 500 as well
+> Note: The status lights shown here are the same for the [Victor SPX](https://github.com/J-The-Fox/FRC-Team-5098/wiki/Victor-SPX) and [Falcon 500](https://github.com/J-The-Fox/FRC-Team-5098/wiki/Falcon-500) as well
 
 | LEDs                         | Colors         | Talon SRX State                                                        |
 |------------------------------|----------------|----------------------------------------------------------------------- |
