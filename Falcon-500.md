@@ -16,6 +16,8 @@ The Falcon 500 is an all in one motor controller plus motor. The motor that is u
 
 > Note: The status lights shown here are the same for the [Victor SPX](https://github.com/J-The-Fox/FRC-Team-5098/wiki/Victor-SPX) and [Talon SRX](https://github.com/J-The-Fox/FRC-Team-5098/wiki/Talon-SRX) as well
 
+Status lights during normal operation 
+
 | LEDs                         | Colors         | Talon SRX State                                                        |
 |------------------------------|----------------|----------------------------------------------------------------------- |
 | Both                         | Blinking Green | Forward throttle is applied. Blink rate is proportional to Duty Cycle. |
@@ -29,6 +31,21 @@ The Falcon 500 is an all in one motor controller plus motor. The motor that is u
 | LEDs Strobe towards (M+)     | Off/Red        | Reverse Limit Switch or Reverse Soft Limit                             |
 | LED1 Only (closest to M+/V+) | Green/Orange   | In Boot-loader                                                         |
 | LEDs Strobe towards (M+)     | Off/Orange     | Thermal Fault / Shutoff (Talon FX Only)                                |
+
+Status lights during calibration
+
+| Status LEDs Blink Code | Talon SRX State        |
+| ---------------------- | ---------------------- |
+| Flashing Red/Green     | Calibration Mode       |
+| Blinking Green         | Successful Calibration |
+| Blinking Red           | Failed Calibration     |
+
+B/C CAL button color
+
+| B/C CAL Button Color | Talon SRX State |
+| -------------------- | --------------- |
+| Solid Red            | Brake Mode      |
+| Off                  | Coast Mode      |
 
 > Credit:  
 > [WPILib Docs](https://docs.wpilib.org/en/stable/index.html)  
