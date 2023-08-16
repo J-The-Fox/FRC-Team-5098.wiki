@@ -14,7 +14,7 @@ The Victor SPX is a motor controller used for controlling motors. We only have a
 
 # Status Lights
 
-> Note: The status lights shown here are the same for the [Talon SRX](https://github.com/J-The-Fox/FRC-Team-5098/wiki/Talon-SRX) and Falcon 500 as well
+> Note: The status lights shown here are the same for the [Talon SRX](https://github.com/J-The-Fox/FRC-Team-5098/wiki/Talon-SRX) and [Falcon 500](https://github.com/J-The-Fox/FRC-Team-5098/wiki/Falcon-500) as well
 
 | LEDs                         | Colors         | Talon SRX State                                                        |
 |------------------------------|----------------|----------------------------------------------------------------------- |
