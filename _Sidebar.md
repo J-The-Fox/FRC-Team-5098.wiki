@@ -22,13 +22,29 @@
         - Power Distribution Hub
         - 
     - **Other**
-- ### Software
+- ### Software and Coding
+    - **Java**
+        - General
+            - [Data Types](https://github.com/J-The-Fox/FRC-Team-5098/wiki/Java-Data-Types)
+            - [Operators](https://github.com/J-The-Fox/FRC-Team-5098/wiki/Java-Operators)
+        - Robot Integration
+            - [Vendordeps](https://github.com/J-The-Fox/FRC-Team-5098/wiki/Vendordeps)
+            - CTRE Hardware
+            - NavX Hardware
+            - Ni Hardware
+            - Rev Hardware
+    - **Python**
+        - General
+            - Data Types
+            - Operators
+        - Robot Integration
+            - Vendordeps
+            - CTRE Hardware
+            - NavX Hardware
+            - Ni Hardware
+            - Rev Hardware
     - **WPILib**
         - [Installation](https://github.com/J-The-Fox/FRC-Team-5098/wiki/WPILib-Installation)
-        - [Vendordeps](https://github.com/J-The-Fox/FRC-Team-5098/wiki/Vendordeps)
-        - REV Examples
-        - CTRE Examples
-        - NavX Examples
         - Shuffle Board
         - Smart Dashboard
     - **NI / FRC Game Tools**
