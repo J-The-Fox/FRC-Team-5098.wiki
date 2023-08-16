@@ -1,4 +1,4 @@
-# Java Data Types
+# Overview
 
 There are 2 different data types in Java. Primitive and Non-Primitive  
 What is the difference?  
