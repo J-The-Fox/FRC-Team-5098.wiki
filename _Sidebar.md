@@ -4,9 +4,9 @@
 - ### Hardware
     - General
     - **CTRE**
-        - Victor SPX
-        - Talon SRX
         - Falcon 500
+        - [Talon SRX](https://github.com/J-The-Fox/FRC-Team-5098/wiki/Talon-SRX)
+        - Victor SPX
         - CANcoder
         - Pneumatic Control Module
         - Voltage Regulator Module
