@@ -7,10 +7,10 @@
         - [Falcon 500](https://github.com/J-The-Fox/FRC-Team-5098/wiki/Falcon-500)
         - [Talon SRX](https://github.com/J-The-Fox/FRC-Team-5098/wiki/Talon-SRX)
         - [Victor SPX](https://github.com/J-The-Fox/FRC-Team-5098/wiki/Victor-SPX)
-        - CANcoder
-        - Pneumatic Control Module
-        - Voltage Regulator Module
-        - Power Distribution Panel
+        - [CANCoder](https://github.com/J-The-Fox/FRC-Team-5098/wiki/CANCoder)
+        - [Pneumatic Control Module](https://github.com/J-The-Fox/FRC-Team-5098/wiki/Pneumatic-Control-Module)
+        - [Voltage Regulator Module](https://github.com/J-The-Fox/FRC-Team-5098/wiki/Voltage-Regulator-Module)
+        - [Power Distribution Panel](https://github.com/J-The-Fox/FRC-Team-5098/wiki/Power-Distribution-Panel)
     - **NI**
         - RoboRio
     - **REV**
