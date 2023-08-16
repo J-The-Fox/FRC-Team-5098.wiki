@@ -1,4 +1,4 @@
-# Java Operators
+# Overview
 
 Operators are used to compare, alter or otherwise edit two different types  
 There are a few groups that you could put operators in:  
@@ -10,7 +10,7 @@ There are a few groups that you could put operators in:
 
 > There are also Bitwise Operators but these are used for binary operations. Which is not what we are using
 
-## Arithmetic Operators
+# Arithmetic Operators
 
 These are pretty much your standard math operators that would be used when computing values
 
@@ -37,7 +37,7 @@ i = Math.pow(8, i); // 8 to the power of i
 System.out.println(i);
 ```
 
-## Comparison Operators
+# Comparison Operators
 
 These operators compare two instances of a type together
 
@@ -52,7 +52,7 @@ These consist of greater than, less than, equals to and all the mix
 | `<=`     | Less Than or Equals To    | Sees if an item is less or equal to another    | `4 >= 7` |
 
 
-## Logical Operators
+# Logical Operators
 
 These are your And and Or operators as well as the Not operator  
 | Operator                  | Name | Function                                 | Example                                   |
@@ -65,7 +65,7 @@ These are your And and Or operators as well as the Not operator
 Don't mind the HTML + Markdown nonsense. Had to use the pipe character (|) but that is also a format character for the the table so had to do some funny business to get it to work. It works though, not changing it.
 --->
 
-## Ternary Operator
+# Ternary Operator
 
 This operator takes an if statement and shortens it down into one line. Helpful for organization and shortening of code. But is a little confusing at first glace.
 
@@ -111,4 +111,5 @@ class Ternary {
 ```
 
 This code does the same thing except uses a ternary operator instead of a if-else statement.  
+
 > Note: Ternary operators don't replace if-else statements. It can simplify simple if-else statements but can be more complicated to use a lot of ternary operators on more complicated if-else statements
