@@ -25,6 +25,9 @@ The following operators fall under this category:
 | `++`     | Increment      | Increments the value by 1            | `int i = 3++;`   |
 | `--`     | Decrement      | Decreases the value by 1             | `int i = 3--;`   |
 
+> When using `/` on an int, any decimal that gets left over will be removed without rounding.  
+> It's usually better to use a double or float when doing division in Java
+
 For other operations such as exponents, additional imports are required  
 The example shown below is for exponents and uses the `java.lang.Math` import
 ```java
