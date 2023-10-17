@@ -4,7 +4,7 @@
 - ### Hardware
     - General
     - **CTRE**
-        - [Kraken X60(https://github.com/J-The-Fox/FRC-Team-5098/wiki/Kraken-X60)
+        - [Kraken X60](https://github.com/J-The-Fox/FRC-Team-5098/wiki/Kraken-X60)
         - [Falcon 500](https://github.com/J-The-Fox/FRC-Team-5098/wiki/Falcon-500)
         - [Talon SRX](https://github.com/J-The-Fox/FRC-Team-5098/wiki/Talon-SRX)
         - [Victor SPX](https://github.com/J-The-Fox/FRC-Team-5098/wiki/Victor-SPX)
